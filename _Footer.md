@@ -1,0 +1,2 @@
+
+<p align="center">   <strong>Ostadbun</strong>   <br />   Making academic experiences more transparent.   <br /><br />   <a href="https://github.com/USERNAME/REPOSITORY">GitHub Repository</a>   ·   <a href="https://github.com/USERNAME/REPOSITORY/issues">Report an Issue</a>   ·   <a href="https://github.com/USERNAME/REPOSITORY/discussions">Discussions</a>   <br /><br />   <sub>Built with ❤️ by the Ostadbun community.</sub> </p>
